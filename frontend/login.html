@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Login - Job Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Job Tracker (PoC)</h1>
+
+    <div class="card">
+      <h2>Register</h2>
+      <label>Name</label>
+      <input id="r_name" placeholder="Your name" />
+      <label>Email</label>
+      <input id="r_email" placeholder="you@example.com" />
+      <label>Password</label>
+      <input id="r_pass" type="password" placeholder="Password" />
+      <button id="btnRegister">Register</button>
+    </div>
+
+    <div class="card">
+      <h2>Login</h2>
+      <label>Email</label>
+      <input id="l_email" placeholder="you@example.com" />
+      <label>Password</label>
+      <input id="l_pass" type="password" placeholder="Password" />
+      <button id="btnLogin">Login</button>
+    </div>
+
+    <p id="msg" class="msg"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
